@@ -17,7 +17,7 @@ interests:
   - Artificial intelligence & quantum computing
   - Backend engineering & developer tools
   - Emulation & low-level systems
-outside_code: [Football, Cricket, Gaming]
+outside_code: [Football, Cricket, Gaming , In That Order]
 ```
 
 I like taking systems apart, understanding how they work, and building something useful with what I learn. Currently exploring everything from quantum attention mechanisms to CPU emulation.
