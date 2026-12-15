@@ -1,6 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:172554,100:0891b2&height=190&section=header&text=UTKARSH%20TRIPATHY&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%2F%20Intelligent%20Systems&descAlignY=62&descSize=15" alt="Utkarsh Tripathy — Software Engineering / Intelligent Systems" />
+<img width="100%" src="./banner.webp" alt="Spider-Man meets GTA San Andreas" />
+
+<h1>Utkarsh Tripathy</h1>
+<p>Software Engineering / Intelligent Systems</p>
 
 <a href="https://www.linkedin.com/in/utkarsh-tripathy-0a2032333/"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/utkarshtripathy1030?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
@@ -49,5 +52,5 @@ I like taking systems apart, understanding how they work, and building something
 
 <div align="center">
 <sub>Always curious. Always building.</sub>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:172554,100:0891b2&height=90&section=footer" alt=""/>
+
 </div>
