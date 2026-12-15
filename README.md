@@ -1,9 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner.webp" alt="Spider-Man meets GTA San Andreas" />
-
-<h1>Utkarsh Tripathy</h1>
-<p>Software Engineering / Intelligent Systems</p>
+<img width="100%" src="./banner-overlay.svg" alt="Utkarsh Tripathy — Software Engineering / Intelligent Systems" />
 
 <a href="https://www.linkedin.com/in/utkarsh-tripathy-0a2032333/"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/utkarshtripathy1030?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
